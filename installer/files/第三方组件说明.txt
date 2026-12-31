@@ -1,0 +1,10 @@
+万智口播工坊 V1.19 第三方组件说明
+
+Electron / Chromium：MIT 许可及 Chromium 第三方许可，随 Electron 运行目录保留。
+FFmpeg / FFprobe：遵循随附构建的许可条款，发布时在 LICENSES\FFmpeg-LICENSE.txt 保留原始许可文本。
+cloudflared：Cloudflare 开源隧道客户端，Apache License 2.0，详见 https://github.com/cloudflare/cloudflared。
+Python：Python Software Foundation License Version 2，原始 LICENSE.txt 位于 resources\python\LICENSE.txt。
+Python 第三方包：Pillow、NumPy、OpenCV、ONNX Runtime、Playwright、pywin32、PyYAML、six、pyclipper、Shapely、tqdm 等，各自许可与元数据位于 resources\python\Lib\site-packages\*.dist-info。
+OCR 组件：rapidocr_onnxruntime、pyclipper、Shapely 及其模型许可与元数据位于 resources\app\models\ocr108。
+
+本软件不随安装包分发下列大型可选模型：CosyVoice 权重、GGUF 文案模型、SenseVoice 模型、Duix-Avatar/HeyGem 服务与权重。用户自行部署时，应自行核对模型许可和硬件条件。
